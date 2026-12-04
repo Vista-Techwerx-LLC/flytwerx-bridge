@@ -1,11 +1,11 @@
 {
-  "version": "1.1.1",
-  "url": "https://github.com/Vista-Techwerx-LLC/flytwerx-bridge/releases/download/v1.1.1/FlytWERX-Bridge.exe",
-  "sha256": "F9DBF15333E0C0FAC7D0C65643F27490E8182A76D7750A5EDD1B5A9FEC2673D9",
-  "notes": "FlytWERX Bridge v1.1.1 — local/cloud sync fixes, Local+Cloud dual stream, Profile ID reclaim",
+  "version": "1.1.2",
+  "url": "https://github.com/Vista-Techwerx-LLC/flytwerx-bridge/releases/download/v1.1.2/FlytWERX-Bridge.exe",
+  "sha256": "A62ABD47C229B6588F196F1D5BC74557565875B0EC8609BD0D5103EBE3EEA40B",
+  "notes": "FlytWERX Bridge v1.1.2 — local/cloud sync fixes, Local+Cloud dual stream, Profile ID reclaim",
   "windows": {
-    "url": "https://github.com/Vista-Techwerx-LLC/flytwerx-bridge/releases/download/v1.1.1/FlytWERX-Bridge.exe",
-    "sha256": "F9DBF15333E0C0FAC7D0C65643F27490E8182A76D7750A5EDD1B5A9FEC2673D9"
+    "url": "https://github.com/Vista-Techwerx-LLC/flytwerx-bridge/releases/download/v1.1.2/FlytWERX-Bridge.exe",
+    "sha256": "A62ABD47C229B6588F196F1D5BC74557565875B0EC8609BD0D5103EBE3EEA40B"
   },
   "macos": {
     "url": "https://github.com/Vista-Techwerx-LLC/flytwerx-bridge/releases/download/v1.1.0/FlytWERX-Bridge.dmg",
